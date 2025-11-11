@@ -1,4 +1,4 @@
-Doctor-wise Report
+Doctor-wise Reports
 1,amit,Dr.Sharma
 2,ram,Dr.Sharma
 3,shayam,Dr.Sharma
